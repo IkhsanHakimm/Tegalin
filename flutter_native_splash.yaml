@@ -1,0 +1,6 @@
+flutter_native_splash:
+  color: "#0000FF" # Latar belakang biru
+  image: assets/logo/logo.png # Path logo Anda
+  android: true
+  ios: true
+  web: false
